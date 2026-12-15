@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudioPsy · Studio di psicoterapia</title>
+<meta name="claude:search" content="Sito di una pagina per StudioPsy, uno studio di psicoterapia: approccio sistemico-relazionale, aree di intervento, percorsi individuali, di coppia, familiari e online, come si inizia, domande frequenti e contatti. Toni prugna e cipria con un'illustrazione di due poltrone una di fronte all'altra accanto a una finestra. Simile al sito di un professionista o di uno studio medico.">
+<meta name="description" content="StudioPsy, studio di psicoterapia a orientamento sistemico-relazionale. Percorsi per individui, coppie e famiglie, in studio e online.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="StudioPsy">
+<meta property="og:title" content="StudioPsy · Studio di psicoterapia">
+<meta property="og:description" content="Psicoterapia sistemico-relazionale per individui, coppie e famiglie, in studio e online.">
+<meta name="theme-color" content="#3a2238">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%233a2238'/%3E%3Ccircle cx='26' cy='32' r='13' fill='none' stroke='%23f0d9cf' stroke-width='4'/%3E%3Ccircle cx='38' cy='32' r='13' fill='none' stroke='%23e8705a' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#fbf6f1,#1f1420);
+  --blush:light-dark(#f0d9cf,#2c1d2d);
+  --plum:#3a2238;
+  --plum-2:#4b2e48;
+  --ink:light-dark(#2e1b2c,#f3e6e0);
+  --muted:light-dark(#6d5868,#c7b3bd);
+  --coral:light-dark(#c9503a,#f08a73);
+  --line:light-dark(rgba(58,34,56,.16),rgba(243,230,224,.16));
+  --card:light-dark(#fff,#291a2a);
+  --serif:"Fraunces",Georgia,serif;
+  --sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(2rem,4.4vw,3.2rem);letter-spacing:-.02em}
+h3{font-size:1.4rem}
+p{margin:0 0 1rem}
+.wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:1rem;top:-5rem;z-index:50;padding:.7rem 1rem;background:#fff;color:#000}
+.skip:focus{top:1rem}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--plum);color:#f6e9e3}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:1rem}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.brand svg{flex:none}
+.brand b{font-family:var(--serif);font-weight:500;font-size:1.35rem;letter-spacing:-.01em}
+.brand small{display:block;font-size:.8rem;opacity:.72;margin-top:-2px}
+nav{display:flex;gap:1.6rem;align-items:center}
+nav a{text-decoration:none;font-size:.95rem;padding:.4rem 0}
+nav a:hover{color:#f6b9a9}
+nav .cta{padding:.6rem 1.1rem;border-radius:99px;background:#f0d9cf;color:var(--plum);font-weight:600}
+nav .cta:hover{background:#fff;color:var(--plum)}
+.menu{display:none;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:none;color:inherit;font-size:1.2rem;cursor:pointer}
+
+/* hero */
+.hero{background:var(--plum);color:#f6e9e3;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:3rem;align-items:center;padding-block:4rem 0}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.4rem);letter-spacing:-.025em}
+.hero h1 i{font-style:italic;color:#f6b9a9}
+.lead{font-size:1.2rem;color:#e6d2d6;max-width:34rem;margin:1.5rem 0 2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;align-items:center;padding-bottom:4rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;min-height:50px;padding:.8rem 1.5rem;border-radius:99px;background:var(--coral);color:#fff;text-decoration:none;font-weight:600;transition:transform .2s}
+.hero .btn{background:#e8705a}
+.btn:hover{transform:translateY(-2px)}
+.link{text-underline-offset:.3em;text-decoration-color:#f6b9a9}
+.art{align-self:end}
+.art svg{display:block;width:100%;height:auto}
+
+/* sections */
+section{padding-block:clamp(4rem,8vw,7rem)}
+.kicker{color:var(--coral);font-weight:600;margin-bottom:.8rem}
+.two{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,6vw,6rem);align-items:start}
+.big{font-family:var(--serif);font-size:clamp(1.3rem,2.2vw,1.7rem);line-height:1.4}
+.muted{color:var(--muted)}
+.facts{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem;padding:0;list-style:none}
+.facts li{padding:.45rem .9rem;border:1px solid var(--line);border-radius:99px;font-size:.92rem}
+.portrait{aspect-ratio:4/5;border-radius:200px 200px 24px 24px;background:var(--blush);display:grid;place-items:center;overflow:hidden;max-width:380px}
+.portrait svg{width:100%;height:100%}
+
+/* areas */
+.areas{background:var(--blush)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem 3rem;margin-bottom:2.5rem}
+.head p{max-width:30rem;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}
+.area{background:var(--card);border-radius:20px;padding:1.6rem}
+.area h3{margin-bottom:.5rem}
+.area p{margin:0;color:var(--muted);font-size:.97rem}
+
+/* percorsi */
+.paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;border-top:1px solid var(--line)}
+.path{padding:2rem 1.5rem 2rem 0;border-bottom:1px solid var(--line)}
+.path h3{font-size:1.7rem;margin-bottom:.7rem}
+.path .meta{font-size:.9rem;color:var(--coral);font-weight:600;margin-bottom:.6rem}
+
+/* steps */
+.steps{background:var(--plum);color:#f6e9e3}
+.steps .muted{color:#d9c3ca}
+.track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin-top:3rem;counter-reset:s;padding:0;list-style:none}
+.track li{position:relative;padding-top:4.2rem}
+.track li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:3rem;height:3rem;border-radius:50%;display:grid;place-items:center;background:#f0d9cf;color:var(--plum);font-family:var(--serif);font-size:1.3rem}
+.track li::after{content:"";position:absolute;top:1.5rem;left:3.6rem;right:-1rem;height:1px;background:rgba(240,217,207,.35)}
+.track li:last-child::after{display:none}
+.track h3{margin-bottom:.5rem}
+.track p{color:#d9c3ca;margin:0}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:1.1rem 0}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;font-family:var(--serif);font-size:1.25rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;min-height:44px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--coral);font-size:1.6rem;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:.8rem 0 0;color:var(--muted);max-width:44rem}
+
+/* contatti */
+.contact{background:var(--blush)}
+.panel{background:var(--card);border-radius:24px;padding:clamp(1.5rem,4vw,2.5rem)}
+dl{display:grid;gap:1.1rem;margin:1.5rem 0 0}
+dt{font-size:.85rem;color:var(--muted);font-weight:600}
+dd{margin:0}
+dd a{text-decoration-color:var(--coral);text-underline-offset:.25em}
+.todo{color:var(--muted);font-style:italic}
+.sos{margin-top:2rem;padding:1.2rem 1.4rem;border-left:4px solid var(--coral);background:var(--card);border-radius:0 14px 14px 0;font-size:.95rem}
+.sos p{margin:0}
+
+footer{background:var(--plum);color:#d9c3ca;padding-block:2.5rem;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem 2rem}
+footer b{font-family:var(--serif);font-weight:500;color:#fff;font-size:1.1rem}
+footer p{margin:0}
+
+@media (max-width:860px){
+  .menu{display:grid;place-items:center}
+  nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.25rem 1.25rem;background:var(--plum)}
+  nav.open{display:flex}
+  nav a{padding:.9rem 0;border-bottom:1px solid rgba(255,255,255,.12)}
+  nav .cta{margin-top:1rem;text-align:center;border:0}
+  .hero .wrap,.two{grid-template-columns:1fr}
+  .hero .wrap{padding-top:3rem;gap:0}
+  .btns{padding-bottom:2.5rem}
+  .track{grid-template-columns:1fr}
+  .track li::after{display:none}
+  .portrait{max-width:300px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="StudioPsy, torna all’inizio">
+      <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><circle cx="26" cy="32" r="14" fill="none" stroke="#f0d9cf" stroke-width="3.5"/><circle cx="38" cy="32" r="14" fill="none" stroke="#e8705a" stroke-width="3.5"/></svg>
+      <span><b>StudioPsy</b><small>Studio di psicoterapia</small></span>
+    </a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Apri il menu">☰</button>
+    <nav id="nav" aria-label="Navigazione principale">
+      <a href="#approccio">Approccio</a>
+      <a href="#aree">Aree</a>
+      <a href="#percorsi">Percorsi</a>
+      <a href="#come-iniziare">Come iniziare</a>
+      <a href="#domande">Domande</a>
+      <a class="cta" href="#contatti">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenuto">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <h1>Uno spazio per <i>fermarsi</i>, ascoltarsi e ripartire.</h1>
+        <p class="lead">StudioPsy è uno studio di psicoterapia a orientamento sistemico-relazionale. Accoglie persone, coppie e famiglie che attraversano un momento difficile, o che desiderano semplicemente capirsi meglio.</p>
+        <div class="btns">
+          <a class="btn" href="#contatti">Fissa un primo colloquio <span aria-hidden="true">→</span></a>
+          <a class="link" href="#come-iniziare">Come funziona</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 600 460">
+          <!-- parete e finestra -->
+          <rect x="330" y="30" width="190" height="230" rx="95" fill="#4b2e48"/>
+          <rect x="345" y="45" width="160" height="200" rx="80" fill="#f6c8b4"/>
+          <circle cx="425" cy="150" r="46" fill="#f7dccf"/>
+          <path d="M345 200 Q400 170 450 195 T505 185 V245 H345Z" fill="#e8a493" opacity=".7"/>
+          <line x1="425" y1="45" x2="425" y2="245" stroke="#4b2e48" stroke-width="6"/>
+          <line x1="345" y1="150" x2="505" y2="150" stroke="#4b2e48" stroke-width="6"/>
+          <!-- luce sul pavimento -->
+          <path d="M345 460 L505 460 L580 330 L420 330Z" fill="#f6c8b4" opacity=".12"/>
+          <!-- pavimento / tappeto -->
+          <rect x="0" y="400" width="600" height="60" fill="#2e1a2d"/>
+          <ellipse cx="300" cy="420" rx="240" ry="26" fill="#e8705a" opacity=".85"/>
+          <ellipse cx="300" cy="420" rx="200" ry="18" fill="none" stroke="#f0d9cf" stroke-width="2" opacity=".6"/>
+          <!-- pianta -->
+          <rect x="525" y="330" width="44" height="74" rx="8" fill="#c9503a"/>
+          <path d="M547 330 C520 280 500 270 488 230 C520 245 540 280 547 330Z" fill="#7a9a7e"/>
+          <path d="M547 330 C560 270 585 250 590 205 C565 230 552 280 547 330Z" fill="#91b094"/>
+          <path d="M547 330 C540 290 545 250 560 215 C565 260 555 300 547 330Z" fill="#6c8c70"/>
+          <!-- poltrona sinistra -->
+          <g>
+            <rect x="60" y="250" width="150" height="120" rx="40" fill="#f0d9cf"/>
+            <rect x="40" y="300" width="50" height="90" rx="22" fill="#e6c6b9"/>
+            <rect x="180" y="300" width="50" height="90" rx="22" fill="#e6c6b9"/>
+            <rect x="80" y="330" width="120" height="50" rx="18" fill="#f6e5dd"/>
+            <rect x="60" y="388" width="10" height="20" fill="#2e1a2d"/>
+            <rect x="200" y="388" width="10" height="20" fill="#2e1a2d"/>
+            <rect x="95" y="275" width="56" height="46" rx="16" fill="#e8705a" transform="rotate(-8 123 298)"/>
+          </g>
+          <!-- tavolino -->
+          <rect x="268" y="335" width="64" height="8" rx="4" fill="#f0d9cf"/>
+          <rect x="296" y="343" width="8" height="60" fill="#f0d9cf"/>
+          <rect x="282" y="317" width="22" height="18" rx="3" fill="#f6e5dd"/>
+          <path d="M288 317 q5 -12 10 0" fill="#fff"/>
+          <rect x="310" y="321" width="14" height="14" rx="3" fill="#e8705a"/>
+          <!-- poltrona destra -->
+          <g>
+            <rect x="390" y="250" width="150" height="120" rx="40" fill="#8e5f86"/>
+            <rect x="370" y="300" width="50" height="90" rx="22" fill="#7a4f73"/>
+            <rect x="510" y="300" width="50" height="90" rx="22" fill="#7a4f73"/>
+            <rect x="410" y="330" width="120" height="50" rx="18" fill="#9d6e95"/>
+            <rect x="390" y="388" width="10" height="20" fill="#2e1a2d"/>
+            <rect x="530" y="388" width="10" height="20" fill="#2e1a2d"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="approccio">
+    <div class="wrap two">
+      <div class="portrait" aria-hidden="true"><svg viewBox="0 0 300 375"><g stroke="#c9503a" stroke-width="2" opacity=".55"><line x1="150" y1="120" x2="80" y2="230"/><line x1="150" y1="120" x2="220" y2="230"/><line x1="80" y1="230" x2="220" y2="230"/><line x1="150" y1="120" x2="150" y2="300"/><line x1="80" y1="230" x2="150" y2="300"/><line x1="220" y1="230" x2="150" y2="300"/></g><circle cx="150" cy="120" r="34" fill="#3a2238"/><circle cx="80" cy="230" r="28" fill="#e8705a"/><circle cx="220" cy="230" r="28" fill="#8e5f86"/><circle cx="150" cy="300" r="20" fill="#f6e5dd" stroke="#3a2238" stroke-width="3"/></svg></div>
+      <div>
+        <p class="kicker">L’approccio</p>
+        <h2>Nessuno sta male da solo.</h2>
+        <p class="big" style="margin-top:1.5rem">La prospettiva sistemico-relazionale guarda alla persona dentro le sue relazioni: la famiglia, la coppia, il lavoro, la storia da cui proviene.</p>
+        <p class="muted">Un sintomo, un conflitto o un blocco hanno spesso un senso all’interno dei legami in cui nascono. In terapia li si osserva insieme, per riconoscere gli schemi che si ripetono e aprire nuovi modi di stare con sé e con gli altri. Si può lavorare individualmente, in coppia o con la famiglia, in uno spazio riservato e non giudicante, rispettando i tempi e le risorse di ciascuno.</p>
+        <ul class="facts">
+          <li>Orientamento sistemico-relazionale</li>
+          <li>Individui, coppie e famiglie</li>
+          <li>In studio e online</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="aree">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="kicker">Aree di intervento</p><h2>Ciò che si può portare in terapia.</h2></div>
+        <p class="muted">Non serve avere un “problema” preciso per iniziare. A volte basta sentire che qualcosa non va come vorremmo.</p>
+      </div>
+      <div class="grid" id="areas"></div>
+    </div>
+  </section>
+
+  <section id="percorsi">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="kicker">Percorsi</p><h2>Modalità diverse, la stessa cura.</h2></div>
+      </div>
+      <div class="paths">
+        <article class="path">
+          <p class="meta">Sedute di circa 50 minuti</p>
+          <h3>Psicoterapia individuale</h3>
+          <p class="muted">Un percorso per adulti, con incontri di norma settimanali, per lavorare su ciò che fa soffrire e su ciò che si desidera cambiare.</p>
+        </article>
+        <article class="path">
+          <p class="meta">Sedute di circa 60–75 minuti</p>
+          <h3>Terapia di coppia</h3>
+          <p class="muted">Per coppie in crisi o in una fase di passaggio: ritrovare un dialogo, affrontare i conflitti, decidere con più chiarezza.</p>
+        </article>
+        <article class="path">
+          <p class="meta">Con più membri della famiglia</p>
+          <h3>Terapia familiare</h3>
+          <p class="muted">Quando le difficoltà di uno coinvolgono tutti: incontri con genitori, figli o altri familiari per comprendere cosa accade e ritrovare un equilibrio.</p>
+        </article>
+        <article class="path">
+          <p class="meta">In videochiamata</p>
+          <h3>Colloqui online</h3>
+          <p class="muted">Per chi vive lontano, viaggia spesso o preferisce incontrarsi da casa, con la stessa riservatezza dello studio.</p>
+        </article>
+        <article class="path">
+          <p class="meta">Ciclo breve</p>
+          <h3>Consulenza psicologica</h3>
+          <p class="muted">Pochi incontri per mettere a fuoco una difficoltà specifica e valutare insieme se e come proseguire.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="come-iniziare">
+    <div class="wrap">
+      <p class="kicker" style="color:#f6b9a9">Come iniziare</p>
+      <h2>Il primo passo è più semplice di quanto sembri.</h2>
+      <ol class="track">
+        <li><h3>Il contatto</h3><p>Una telefonata, un messaggio o una email. La risposta arriva di solito entro un giorno lavorativo.</p></li>
+        <li><h3>Primo colloquio</h3><p>Un incontro conoscitivo per raccontare cosa porta allo studio e capire insieme di cosa ha bisogno.</p></li>
+        <li><h3>Il percorso</h3><p>Se decidiamo di proseguire, concordiamo obiettivi, frequenza e modalità degli incontri.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="domande">
+    <div class="wrap two">
+      <div><p class="kicker">Domande frequenti</p><h2>Prima di iniziare.</h2></div>
+      <div>
+        <details><summary>Che differenza c’è tra psicologo e psicoterapeuta?</summary><p>Lo psicoterapeuta è uno psicologo (o un medico) che, dopo la laurea e l’abilitazione, ha completato una specializzazione quadriennale in psicoterapia. Può quindi condurre percorsi di cura strutturati, oltre ai colloqui di sostegno e consulenza.</p></details>
+        <details><summary>Quanto dura un percorso?</summary><p>Dipende dalla persona e dagli obiettivi. Alcuni percorsi durano pochi mesi, altri più a lungo. Ne parliamo apertamente fin dall’inizio e facciamo il punto insieme lungo la strada.</p></details>
+        <details><summary>Quello che racconto resta riservato?</summary><p>Sì. Lo psicoterapeuta è tenuto al segreto professionale dal Codice Deontologico degli Psicologi italiani. I dati personali sono trattati nel rispetto della normativa sulla privacy.</p></details>
+        <details><summary>La seduta è detraibile?</summary><p>Sì. Le prestazioni sanitarie rese da psicologi e psicoterapeuti sono detraibili come spese mediche nella dichiarazione dei redditi. Il pagamento va effettuato con metodi tracciabili.</p></details>
+        <details><summary>Funziona anche online?</summary><p>Per molte persone sì. I colloqui online si svolgono su piattaforme sicure, da un luogo tranquillo in cui ci si senta liberi di parlare.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contatti">
+    <div class="wrap two">
+      <div>
+        <p class="kicker">Contatti</p>
+        <h2>Scrivere o chiamare per un primo colloquio.</h2>
+        <p class="muted" style="margin-top:1.2rem">Se non sa da dove cominciare, va bene così: possiamo partire proprio da lì.</p>
+        <div class="sos"><p><b>Se è in pericolo o in una situazione di emergenza</b>, chiami subito il 112 o si rechi al pronto soccorso più vicino. Questo studio non offre un servizio di emergenza.</p></div>
+      </div>
+      <aside class="panel">
+        <h3>StudioPsy</h3>
+        <p class="muted" style="margin:0">Studio di psicoterapia sistemico-relazionale</p>
+        <dl>
+          <div><dt>Sede</dt><dd class="todo">Indirizzo da inserire</dd></div>
+          <div><dt>Telefono</dt><dd class="todo">Numero da inserire</dd></div>
+          <div><dt>Email</dt><dd class="todo">Indirizzo email da inserire</dd></div>
+          <div><dt>Si riceve</dt><dd>Su appuntamento, in studio e online</dd></div>
+          <div><dt>Iscrizione all’Albo</dt><dd class="todo">Ordine degli Psicologi · regione e numero da inserire</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>StudioPsy</b> · Studio di psicoterapia</p>
+    <p>© <span id="year">2026</span> StudioPsy · P. IVA <span class="todo" style="color:inherit">da inserire</span> · <span class="todo" style="color:inherit">Informativa privacy</span></p>
+  </div>
+</footer>
+
+<script>
+{
+  const areas=[
+    ['Ansia e attacchi di panico','Preoccupazioni costanti, tensione, paura che arriva all’improvviso e limita la vita di ogni giorno.'],
+    ['Umore e periodi bui','Tristezza che non passa, perdita di energia e di interesse, senso di vuoto.'],
+    ['Relazioni e coppia','Conflitti, distanza, gelosia, difficoltà a comunicare o a lasciarsi.'],
+    ['Autostima e identità','Sentirsi “mai abbastanza”, fare fatica a riconoscere i propri bisogni e a farli valere.'],
+    ['Lutto e separazioni','Attraversare una perdita, la fine di un legame, un cambiamento che non si è scelto.'],
+    ['Famiglia e passaggi di vita','Figli che crescono, genitorialità, trasferimenti, scelte importanti: quando cambia l’equilibrio di tutti.']
+  ];
+  document.getElementById('areas').innerHTML=areas.map(([t,d])=>`<article class="area"><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+  const btn=document.querySelector('.menu'),nav=document.getElementById('nav');
+  const setMenu=o=>{nav.classList.toggle('open',o);btn.setAttribute('aria-expanded',String(o));btn.textContent=o?'×':'☰';};
+  btn.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+  document.getElementById('year').textContent=String(new Date().getFullYear());
+}
+</script>
+</body>
+</html>
