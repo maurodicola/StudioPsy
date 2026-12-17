@@ -150,6 +150,41 @@ footer p{margin:0}
   .portrait{max-width:300px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.back-to-top {
+      position: fixed;
+      right: 12px;
+      bottom: 10px;
+      z-index: 10100;
+      padding: 0;
+      border: 1px solid rgba(255, 255, 255, .5);
+      border-radius: 4px;
+      background: rgba(0, 0, 0, .5);
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .back-to-top[hidden] { display: none; }
+    .back-to-top span {
+      display: block;
+      width: 42px;
+      height: 42px;
+      background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAMAAAAM7l6QAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAABmUExURQAAAP///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////5WfaagAAAAhdFJOUwCNiZgQzB2E+vF9up/A0OpNdAWUawZoXLTHMfTkPzUXRrNwbC0AAAB0SURBVCjP7dJJDoMwDAVQA4WEhKllaJn5978kLkIVUQML2PJXtp7tlYnuXM3D898H+gFktasa3xR2HWMgTSTwtGngA21GEe8ru4YZUemxiz9NWKelzNndl8l8M+3X2uFJ1+Qa3fBrBKBNVnGz6YR07h85nxmEZAcBhovpBwAAAABJRU5ErkJggg==) center center repeat-y;
+      opacity: .5;
+    }
+    .back-to-top:hover span, .back-to-top:focus-visible span { opacity: 1; }
+    @media (min-width: 768px) {
+      .back-to-top { right: 62px; bottom: 60px; }
+      .back-to-top span { width: 30px; height: 30px; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .back-to-top:hover span {
+        background-position-y: -84px;
+        transition: background-position-y 1s cubic-bezier(.35,.75,.59,.93);
+      }
+    }
+    @media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+      .back-to-top:hover span { background-position-y: -60px; }
+    }
 </style>
 </head>
 <body>
@@ -328,7 +363,7 @@ footer p{margin:0}
         <p class="kicker">Contatti</p>
         <h2>Scrivere o chiamare per un primo colloquio.</h2>
         <p class="muted" style="margin-top:1.2rem">Se non sa da dove cominciare, va bene così: possiamo partire proprio da lì.</p>
-        <div class="sos"><p><b>Se è in pericolo o in una situazione di emergenza</b>, chiami subito il 112 o si rechi al pronto soccorso più vicino. Questo studio non offre un servizio di emergenza.</p></div>
+        <div class="sos"><p><b>Se è in pericolo o in una situazione di emergenza</b>, chiami subito il <strong>112</strong> o si rechi al pronto soccorso più vicino. Questo studio non offre un servizio di emergenza.</p></div>
       </div>
       <aside class="panel">
         <h3>Studio di psicoterapia</h3>
@@ -369,6 +404,19 @@ footer p{margin:0}
   btn.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
   nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
   document.getElementById('year').textContent=String(new Date().getFullYear());
+}
+</script>
+<button class="back-to-top" type="button" aria-label="Torna su" title="Torna su" hidden><span aria-hidden="true"></span></button>
+<script>
+{
+  const backToTop = document.querySelector('.back-to-top');
+  const updateBackToTop = () => { backToTop.hidden = window.scrollY <= 200; };
+  window.addEventListener('scroll', updateBackToTop, { passive: true });
+  updateBackToTop();
+  backToTop.addEventListener('click', () => {
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reducedMotion ? 'instant' : 'smooth' });
+  });
 }
 </script>
 </body>
